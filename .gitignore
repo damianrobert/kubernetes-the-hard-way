@@ -1,0 +1,43 @@
+# Private keys
+*.key
+
+# Certificates and certificate requests
+*.crt
+*.csr
+*.srl
+
+# Kubeconfig files (contain credentials)
+*.kubeconfig
+
+# Encryption configuration (contains encryption keys)
+encryption-config.yaml
+
+# Infrastructure details (private IPs and hostnames)
+machines.txt
+hosts
+
+# CA configuration
+ca.conf
+
+# Legacy naming convention (*.pem / *-csr.json)
+*.pem
+*-csr.json
+*-key.pem
+
+# Editor files
+*.swp
+.idea/
+.vimrc
+
+# Generated configs (may contain secrets)
+configs/
+
+# Build artifacts and binaries
+downloads
+downloads/
+
+# Documentation
+docs/
+
+# Systemd units
+units/
