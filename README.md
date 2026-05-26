@@ -10,7 +10,7 @@ A hands-on walkthrough of building a Kubernetes cluster entirely from scratch, f
 
 | Machine | Role | FQDN | IP |
 |---|---|---|---|
-| jumpbox | Administration host | — | local |
+| jumpbox | Administration host | — | 192.168.182.6 |
 | k8s-server | Control plane | k8s-server.kbclab.ro | 192.168.182.11 |
 | k8s-node-0 | Worker node | k8s-node-0.kbclab.ro | 192.168.182.14 |
 | k8s-node-1 | Worker node | k8s-node-1.kbclab.ro | 192.168.182.16 |
